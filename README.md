@@ -1,4 +1,4 @@
-# Acoustic-CT reconstruction: data and evaluation  
+# Acoustic-CT reconstruction: data and evaluation
 
 Materials accompanying manuscript MEAS-D-26-12759. This package contains the
 synthetic data generator, Siddon projection and reconstruction code, trained
